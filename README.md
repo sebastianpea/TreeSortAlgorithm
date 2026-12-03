@@ -9,7 +9,7 @@ con dos variantes: **BST simple** y **AVL** (balanceado).
 | Entregable | Enlace |
 |---|---|
 | Video en YouTube (público y listado) | _pendiente: pega aquí el enlace_ |
-| Presentación (PDF) | _pendiente_ |
+| Presentación (PDF) | [`docs/Tree_Sort_Presentacion.pdf`](docs/Tree_Sort_Presentacion.pdf) |
 
 ## Estructura de la solución
 

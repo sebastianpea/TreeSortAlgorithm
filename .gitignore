@@ -1,0 +1,21 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userprefs
+*.pdb
+*.cache
+TestResults/
+*.log
+launchSettings.json.user
+.idea/
+.vscode/
+# Resultados locales (los de docs/benchmark sí se versionan)
+/resultados*.csv
+# Sistema
+Thumbs.db
+.DS_Store

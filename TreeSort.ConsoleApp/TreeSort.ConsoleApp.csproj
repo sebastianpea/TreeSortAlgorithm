@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>TreeSort.ConsoleApp</RootNamespace>
+    <AssemblyName>TreeSortBenchmark</AssemblyName>
+    <!-- El benchmark debe medir código optimizado, aunque se ejecute con "dotnet run". -->
+    <Optimize>true</Optimize>
+    <TieredPGO>true</TieredPGO>
+    <ServerGarbageCollector>false</ServerGarbageCollector>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TreeSort.Core\TreeSort.Core.csproj" />
+  </ItemGroup>
+
+</Project>

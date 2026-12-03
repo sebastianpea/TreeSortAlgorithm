@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>TreeSort.WinForms</RootNamespace>
+    <AssemblyName>TreeSortApp</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <!-- Permite abrir/compilar el proyecto también desde Linux/macOS (no afecta en Windows). -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TreeSort.Core\TreeSort.Core.csproj" />
+  </ItemGroup>
+
+  <!-- Archivos CSV de ejemplo: se copian junto al .exe (carpeta datos_ejemplo). -->
+  <ItemGroup>
+    <None Include="..\datos_ejemplo\*.csv" Link="datos_ejemplo\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

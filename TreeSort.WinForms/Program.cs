@@ -2,10 +2,11 @@ namespace TreeSort.WinForms;
 
 internal static class Program
 {
+    /// <summary>Punto de entrada de la aplicación de escritorio.</summary>
     [STAThread]
-    private static void Main()
+    static void Main()
     {
         ApplicationConfiguration.Initialize();
-        Application.Run(new Form { Text = "Tree Sort", Width = 1000, Height = 640 });
+        Application.Run(new MainForm());
     }
 }
